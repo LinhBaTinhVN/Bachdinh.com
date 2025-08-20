@@ -1,4 +1,4 @@
-# 🛡 File Encrypt/Decrypt Tool – [BachDinh.com](https://BachDinh.com)
+# 🛡 Simple File Encrypt/Decrypt Tool
 
 Một công cụ mã hóa/giải mã file **nhẹ, nhanh và dễ dùng**.  
 Sử dụng thuật toán **XOR** với mật khẩu cố định để bảo vệ hoặc khôi phục dữ liệu.  
